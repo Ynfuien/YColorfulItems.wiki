@@ -75,6 +75,7 @@ Each command supporting input formats have multitude of permissions, so there th
 | `ycolorfulitems.<command>.formats.transition` | \<transition> |
 | `ycolorfulitems.<command>.formats.translatable` | \<lang>, \<tr>, \<translate> |
 
+For the exact usage of MiniMessage go [here](https://docs.advntr.dev/minimessage/format.html)
 
 ### Legacy
 | Permission| Access to code |
